@@ -1,0 +1,8 @@
+/.buildx-initialized
+/.container-*
+/.dockerfile-*
+/.go
+/.idea
+/.licenses
+/.push-*
+/bin
